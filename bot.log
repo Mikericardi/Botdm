@@ -1,0 +1,187 @@
+2025-09-04 04:21:17,929 - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-09-04 04:21:17,932 - INFO - logging in using static token
+2025-09-04 04:21:17,943 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://172.31.85.66:8080
+2025-09-04 04:21:17,943 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-04 04:21:18,940 - INFO - Shard ID None has connected to Gateway (Session ID: 53363305b81b1c8ef399c948d05aadc9).
+2025-09-04 04:21:19,014 - INFO - 172.31.85.66 - - [04/Sep/2025 04:21:19] "GET / HTTP/1.1" 200 -
+2025-09-04 04:21:20,956 - INFO - ✅ Bot login sebagai Bot Duty Report#0475
+2025-09-04 04:21:20,958 - INFO - ✅ Export channel: #🤵〢faction・salary
+2025-09-04 04:22:34,910 - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-09-04 04:22:34,912 - INFO - logging in using static token
+2025-09-04 04:22:34,950 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://172.31.85.66:8080
+2025-09-04 04:22:34,951 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-04 04:22:35,578 - INFO - Shard ID None has connected to Gateway (Session ID: f5a2c569a48d987c283b906398717191).
+2025-09-04 04:22:37,223 - INFO - 172.31.85.66 - - [04/Sep/2025 04:22:37] "GET / HTTP/1.1" 200 -
+2025-09-04 04:22:37,594 - INFO - ✅ Bot login sebagai Bot Duty Report#0475
+2025-09-04 04:22:37,595 - INFO - ✅ Export channel: #🤵〢faction・salary
+2025-09-04 04:23:01,585 - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-09-04 04:23:01,586 - INFO - logging in using static token
+2025-09-04 04:23:01,593 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://172.31.85.66:8080
+2025-09-04 04:23:01,593 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-04 04:23:02,362 - INFO - Shard ID None has connected to Gateway (Session ID: afa9a777291b8a4470c227430f5b3479).
+2025-09-04 04:23:03,587 - INFO - 172.31.85.66 - - [04/Sep/2025 04:23:03] "GET / HTTP/1.1" 200 -
+2025-09-04 04:23:04,374 - INFO - ✅ Bot login sebagai Bot Duty Report#0475
+2025-09-04 04:23:04,374 - INFO - ✅ Export channel: #🤵〢faction・salary
+2025-09-04 04:39:37,354 - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-09-04 04:39:37,357 - INFO - logging in using static token
+2025-09-04 04:39:37,448 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://172.31.76.130:8080
+2025-09-04 04:39:37,448 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-04 04:39:38,257 - INFO - Shard ID None has connected to Gateway (Session ID: 67fbc196fec8316df2551d7ba021737e).
+2025-09-04 04:39:40,336 - INFO - ✅ Bot login sebagai Bot Duty Report#0475
+2025-09-04 04:39:40,348 - INFO - ✅ Export channel: #🤵〢faction・salary
+2025-09-04 04:39:52,906 - INFO - 172.31.76.130 - - [04/Sep/2025 04:39:52] "GET / HTTP/1.1" 200 -
+2025-09-04 04:44:46,101 - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-09-04 04:44:46,103 - INFO - logging in using static token
+2025-09-04 04:44:46,124 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://172.31.76.130:8080
+2025-09-04 04:44:46,125 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-04 04:44:46,719 - INFO - Shard ID None has connected to Gateway (Session ID: dbc9fbbc4b311e1072d2d81aefbe33c4).
+2025-09-04 04:44:48,017 - INFO - 172.31.76.130 - - [04/Sep/2025 04:44:48] "GET / HTTP/1.1" 200 -
+2025-09-04 04:44:48,732 - INFO - ✅ Bot login sebagai Bot Duty Report#0475
+2025-09-04 04:47:02,462 - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-09-04 04:47:02,465 - INFO - logging in using static token
+2025-09-04 04:47:02,475 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://172.31.76.130:8080
+2025-09-04 04:47:02,481 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-04 04:47:03,158 - INFO - Shard ID None has connected to Gateway (Session ID: 70e421da0b37fd82d0353e2a11a01e41).
+2025-09-04 04:47:05,199 - INFO - ✅ Bot login sebagai Bot Duty Report#0475
+2025-09-04 04:47:05,493 - INFO - 172.31.76.130 - - [04/Sep/2025 04:47:05] "GET / HTTP/1.1" 200 -
+2025-09-04 05:04:50,855 - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-09-04 05:04:50,858 - INFO - logging in using static token
+2025-09-04 05:04:50,875 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://172.31.76.130:8080
+2025-09-04 05:04:50,875 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-04 05:04:51,353 - INFO - Shard ID None has connected to Gateway (Session ID: b4874b8299e21ace011499fbd6d6ec54).
+2025-09-04 05:04:53,376 - INFO - ✅ Bot login sebagai Bot Duty Report#0475
+2025-09-04 05:04:53,377 - INFO - ✅ Export channel: #🤵〢faction・salary
+2025-09-04 05:05:49,651 - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-09-04 05:05:49,653 - INFO - logging in using static token
+2025-09-04 05:05:49,663 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://172.31.76.130:8080
+2025-09-04 05:05:49,663 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-04 05:05:50,377 - INFO - Shard ID None has connected to Gateway (Session ID: 0be7d622c190844ced0d9fd6665481c6).
+2025-09-04 05:05:51,378 - INFO - 172.31.76.130 - - [04/Sep/2025 05:05:51] "GET / HTTP/1.1" 200 -
+2025-09-04 05:05:52,394 - INFO - ✅ Bot login sebagai Bot Duty Report#0475
+2025-09-04 05:05:52,394 - INFO - ✅ Export channel: #🤵〢faction・salary
+2025-09-04 05:09:07,938 - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-09-04 05:09:07,944 - INFO - logging in using static token
+2025-09-04 05:09:07,951 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://172.31.76.130:8080
+2025-09-04 05:09:07,951 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-04 05:09:08,733 - INFO - Shard ID None has connected to Gateway (Session ID: fb97f839806aac7c453c46718ed875ef).
+2025-09-04 05:09:10,025 - INFO - 172.31.76.130 - - [04/Sep/2025 05:09:10] "GET / HTTP/1.1" 200 -
+2025-09-04 05:09:10,761 - INFO - ✅ Bot login sebagai Bot Duty Report#0475
+2025-09-04 05:09:10,761 - INFO - ✅ Export channel: #🤵〢faction・salary
+2025-09-04 05:12:47,589 - INFO - Backup created
+2025-09-04 05:16:11,424 - INFO - Backup created
+2025-09-04 05:18:00,858 - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-09-04 05:18:00,861 - INFO - logging in using static token
+2025-09-04 05:18:00,872 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://172.31.76.130:8080
+2025-09-04 05:18:00,873 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-04 05:18:01,506 - INFO - Shard ID None has connected to Gateway (Session ID: 03e0dae16ba55e8afc0d490d4cd2a8f2).
+2025-09-04 05:18:03,523 - INFO - ✅ Bot login sebagai Bot Duty Report#0475
+2025-09-04 05:18:03,523 - INFO - ✅ Export channel: #🤵〢faction・salary
+2025-09-04 05:18:09,547 - INFO - 172.31.76.130 - - [04/Sep/2025 05:18:09] "GET / HTTP/1.1" 200 -
+2025-09-04 05:19:21,570 - INFO - Backup created
+2025-09-04 05:21:14,621 - INFO - Backup created
+2025-09-04 05:59:38,691 - INFO - Shard ID None has successfully RESUMED session 03e0dae16ba55e8afc0d490d4cd2a8f2.
+2025-09-04 06:15:47,814 - INFO - Backup created
+2025-09-04 06:19:20,140 - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-09-04 06:19:20,141 - INFO - logging in using static token
+2025-09-04 06:19:20,159 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://172.31.76.130:8080
+2025-09-04 06:19:20,239 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-04 06:19:21,137 - INFO - Shard ID None has connected to Gateway (Session ID: 56e77c6dff0cf07b6d08da2ca1c19111).
+2025-09-04 06:19:23,148 - INFO - ✅ Bot login sebagai Bot Duty Report#0475
+2025-09-04 06:19:23,148 - INFO - ✅ Export channel: #🤵〢faction・salary
+2025-09-04 06:19:26,044 - INFO - 172.31.76.130 - - [04/Sep/2025 06:19:26] "GET / HTTP/1.1" 200 -
+2025-09-04 06:22:53,553 - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-09-04 06:22:53,556 - INFO - logging in using static token
+2025-09-04 06:22:53,669 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://172.31.76.130:8080
+2025-09-04 06:22:53,671 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-04 06:22:54,341 - INFO - Shard ID None has connected to Gateway (Session ID: 82e5bbb6fec5b35a13e79eead6c83320).
+2025-09-04 06:22:56,445 - INFO - ✅ Bot login sebagai Bot Duty Report#0475
+2025-09-04 06:22:56,445 - INFO - ✅ Export channel: #🤵〢faction・salary
+2025-09-04 06:22:57,946 - INFO - 172.31.76.130 - - [04/Sep/2025 06:22:57] "GET / HTTP/1.1" 200 -
+2025-09-04 06:24:17,952 - INFO - Backup created
+2025-09-04 06:24:39,071 - ERROR - Command error: Command raised an exception: HTTPException: 400 Bad Request (error code: 50035): Invalid Form Body
+In content: Must be 2000 or fewer in length.
+2025-09-04 06:25:33,247 - ERROR - Command error: Command raised an exception: HTTPException: 400 Bad Request (error code: 50035): Invalid Form Body
+In content: Must be 2000 or fewer in length.
+2025-09-04 06:30:31,864 - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-09-04 06:30:31,869 - INFO - logging in using static token
+2025-09-04 06:30:31,938 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://172.31.76.130:8080
+2025-09-04 06:30:31,938 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-04 06:30:32,556 - INFO - Shard ID None has connected to Gateway (Session ID: ce16406f045f86c157442c0c5fde6456).
+2025-09-04 06:30:34,068 - INFO - 172.31.76.130 - - [04/Sep/2025 06:30:34] "GET / HTTP/1.1" 200 -
+2025-09-04 06:30:34,579 - INFO - ✅ Bot login sebagai Bot Duty Report#0475
+2025-09-04 06:30:34,879 - INFO - ✅ Synced 9 slash command(s)
+2025-09-04 06:30:34,879 - INFO - ✅ Export channel: #🤵〢faction・salary
+2025-09-04 06:36:17,651 - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-09-04 06:36:17,657 - INFO - logging in using static token
+2025-09-04 06:36:17,682 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://172.31.76.130:8080
+2025-09-04 06:36:17,682 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-04 06:36:18,284 - INFO - Shard ID None has connected to Gateway (Session ID: 5fae3a67fc6b6efad738c7efe0aff275).
+2025-09-04 06:36:19,238 - INFO - 172.31.76.130 - - [04/Sep/2025 06:36:19] "GET / HTTP/1.1" 200 -
+2025-09-04 06:36:20,339 - INFO - ✅ Bot login sebagai Bot Duty Report#0475
+2025-09-04 06:36:20,660 - INFO - ✅ Synced 9 slash command(s)
+2025-09-04 06:36:20,660 - INFO - ✅ Export channel: #🤵〢faction・salary
+2025-09-04 06:50:39,662 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://172.31.76.130:8080
+2025-09-04 06:50:39,662 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-04 06:50:40,057 - INFO - logging in using static token
+2025-09-04 06:50:41,036 - INFO - Shard ID None has connected to Gateway (Session ID: 340c8248ef6601987c12f37bda11f3db).
+2025-09-04 06:50:43,057 - INFO - ✅ Bot login sebagai Bot Duty Report#0475
+2025-09-04 06:50:43,438 - INFO - ✅ Synced 12 slash command(s)
+2025-09-04 06:50:43,438 - INFO - ✅ Export channel: #🤵〢faction・salary
+2025-09-04 06:51:21,270 - INFO - 172.31.76.130 - - [04/Sep/2025 06:51:21] "GET / HTTP/1.1" 200 -
+2025-09-04 06:51:26,561 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://172.31.76.130:8080
+2025-09-04 06:51:26,561 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-04 06:51:26,855 - INFO - logging in using static token
+2025-09-04 06:51:27,455 - INFO - Shard ID None has connected to Gateway (Session ID: 88028fd4baacde231aa4f4c6450558d7).
+2025-09-04 06:51:29,483 - INFO - ✅ Bot login sebagai Bot Duty Report#0475
+2025-09-04 06:51:29,791 - INFO - ✅ Synced 12 slash command(s)
+2025-09-04 06:51:29,792 - INFO - ✅ Export channel: #🤵〢faction・salary
+2025-09-04 06:51:30,117 - INFO - 172.31.76.130 - - [04/Sep/2025 06:51:30] "GET / HTTP/1.1" 200 -
+2025-09-04 06:51:31,901 - INFO - 172.31.76.130 - - [04/Sep/2025 06:51:31] "GET / HTTP/1.1" 200 -
